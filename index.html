@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather checker</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="icon" href="icon.png">
+    </head>
+    <body class="flex">
+        <div class="container"  style="cursor: pointer;">
+            <h1>Weather App</h1>
+            <input type="text" id="cityInput" autocomplete="off" placeholder="Enter city name" onkeyup="showSuggestions(this.value)"><br><br>
+            <div id = "Suggestions"></div><br>
+            <button onclick="getWeather()">check Weather</button>
+            <div id="weatherResult"></div>
+        </div><br>
+        <div class="dev" style="max-width: 250px;margin: 4rem 4rem; background-color: rgba(13, 42, 99, 0.174); color: white;" >
+            <div>Meet the developer of this site.</div><br>
+            <div>This site was created by kelvin Wambugu who is persuing Bachelor of science o Software Engineering at Muranga University of Technology. He is a young kenyan with technology aspiration and who believes in the power of technology and determined to bring change i the socity</div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

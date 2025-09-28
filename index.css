@@ -1,0 +1,65 @@
+body {
+  background-image: url('Background.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial;
+  background-color: #e0f7fa;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: rgb(177, 177, 235);
+  text-align: center;
+  background: rgb(107, 158, 241);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(186, 158, 220, 0.2);
+}
+.container:hover{
+    transform: scale(1.1);
+}
+
+input {
+  background-color: rgb(243, 236, 236);
+  padding: 10px;
+  width: 200px;
+  cursor:line;
+}
+
+button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 20px;
+  padding: 15px;
+  background-color: rgb(204, 250, 124);
+  cursor: pointer;
+  
+}
+button:hover{
+    transform: scale(1.2);
+}
+
+#weatherResult {
+  margin-top: 20px;
+  font-size: 50px;
+}
+.dev{ 
+    padding: 2rem;
+    border-radius: 6px;
+    font-size: smaller;
+    font-style: oblique;
+    shape-margin: 0cap;
+    shape-rendering: optimizeSpeed;
+    cursor: pointer;
+
+}
+
+.dev:hover{
+    transform: scale(1.3);
+}
+
+
